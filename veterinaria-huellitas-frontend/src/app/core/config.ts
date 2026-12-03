@@ -5,7 +5,7 @@
  *   Después de publicar el back-end, reemplaza la URL de API_PRODUCCION.
  */
 const API_LOCAL = 'http://localhost:8085';
-const API_PRODUCCION = 'https://REEMPLAZAR-CON-LA-URL-DE-RENDER.onrender.com';
+const API_PRODUCCION = 'https://huellitas-api-lajp.onrender.com';
 
 const esLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
