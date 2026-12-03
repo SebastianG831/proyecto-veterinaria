@@ -1,6 +1,7 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { API_BASE_URL } from '../config';
 
 // El usuario inicia sesión con su correo (ya no existe "username")
 export interface LoginRequest {
@@ -27,8 +28,8 @@ export interface MensajeResponse {
 
 @Injectable({ providedIn: 'root' })
 export class AuthService {
-  // URL base de tu backend Spring Boot (puerto 8085, ver application.properties)
-  private readonly API_BASE = 'http://localhost:8085';
+  // URL base del backend Spring Boot (ver core/config.ts)
+  private readonly API_BASE = API_BASE_URL;
 
   constructor(private http: HttpClient) {}
 

@@ -5,12 +5,13 @@ import {
   EstadoReserva, Reserva, ReservaRequest, Servicio, ServicioRequest, Usuario, UsuarioUpdateRequest,
 } from '../models/api.models';
 import { MensajeResponse } from './auth.service';
+import { API_BASE_URL } from '../config';
 
 /** Todos los endpoints del backend usados por las pantallas (ver README del backend). */
 @Injectable({ providedIn: 'root' })
 export class ApiService {
   private http = inject(HttpClient);
-  private readonly API = 'http://localhost:8085/api';
+  private readonly API = `${API_BASE_URL}/api`;
 
   // ----- Servicios -----
   listarServicios(): Observable<Servicio[]> {
